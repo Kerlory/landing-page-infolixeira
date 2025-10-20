@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lixeira Automatizada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Lixeira Automatizada</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h2>Inovação e Sustentabilidade</h2>
+        <p>A lixeira que une higiene, praticidade e tecnologia.</p>
+        <button onclick="scrollToSection('sobre')">Saiba Mais</button>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="section">
+        <h2>Sobre a Lixeira</h2>
+        <p>
+            Nossa lixeira automatizada foi criada para evitar contato físico,
+            garantindo higiene, praticidade e acessibilidade. O sistema abre
+            automaticamente ao detectar presença, ajudando na rotina e na saúde.
+        </p>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="section">
+        <h2>Benefícios</h2>
+        <div class="cards">
+            <div class="card">Higiene</div>
+            <div class="card">Praticidade</div>
+            <div class="card">Saúde</div>
+            <div class="card">Sustentabilidade</div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="section">
+        <h2>Galeria</h2>
+        <div class="galeria-grid">
+            <img src="imagem-lixeira.jpg" alt="Foto 1">
+            <video controls>
+                <source src="vídeo-lixeira.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section">
+        <h2>Dúvidas e Sugestões</h2>
+        <form class="formulario">
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea placeholder="Digite sua mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 - Desenvolvido por Kerlon, Ashlley e Franciele</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
